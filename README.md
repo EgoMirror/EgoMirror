@@ -1,0 +1,28 @@
+# EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data
+
+<div align="center">
+  <p>
+    <a href="https://hwfan.io/about-me/">Hongwei Fan</a><sup>1,2</sup>,
+    <a href="https://github.com/xinyuw922-pixel">Xinyu Wang</a><sup>1,2</sup>,
+    Chenbo Xin<sup>1,2</sup>,
+    Yuxuan Yao<sup>1,2</sup>,
+    Chengwei Zhang<sup>1,2</sup>,
+    <a href="https://lyx0501.github.io/">Yuxing Long</a><sup>1,2</sup>,
+    <a href="https://simanxu.github.io/">Jiafeng Xu</a><sup>1</sup>,
+    <a href="https://clorislili.github.io/clorisLi/">Xiaoqi Li</a><sup>1,2</sup>,
+    <a href="https://zsdonghao.github.io/">Hao Dong</a><sup>1,2</sup>
+  </p>
+  <p><sup>1</sup> CFCS, School of Computer Science, Peking University &nbsp; <sup>2</sup> QYRO</p>
+  <p>
+    <img src="https://img.shields.io/badge/arXiv-Coming_Soon-b31b1b" alt="arXiv coming soon">
+    <a href="https://egomirror.github.io/"><img src="https://img.shields.io/badge/Project_Page-EgoMirror-284cbe" alt="EgoMirror project page"></a>
+  </p>
+</div>
+
+<p align="center">
+  <img src="assets/overview.webp" alt="EgoMirror overview showing binocular egocentric input, synthesized multi-view robot demonstrations, and real-world policy results">
+</p>
+
+EgoMirror converts egocentric human videos into synchronized head and wrist videos with robot actions for policy training. The official implementation is coming soon.
+
+![EgoMirror framework for multi-view video generation and human-robot paired data construction](assets/framework.webp)
