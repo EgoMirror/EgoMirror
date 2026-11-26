@@ -26,3 +26,5 @@
 EgoMirror converts egocentric human videos into synchronized head and wrist videos with robot actions for policy training. The official implementation is coming soon.
 
 ![EgoMirror framework for multi-view video generation and human-robot paired data construction](assets/framework.webp)
+
+![Figure 3. End-to-end demonstration synthesis through 4D perception, robot action retargeting, multi-view video generation, and gripper state estimation](assets/synthesis.webp)
