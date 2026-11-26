@@ -6,7 +6,7 @@
     <a href="https://github.com/xinyuw922-pixel">Xinyu Wang</a><sup>1,2</sup>,
     Chenbo Xin<sup>1,2</sup>,
     Yuxuan Yao<sup>1,2</sup>,
-    Chengwei Zhang<sup>1,2</sup>,
+    Chengwei Zhang<sup>1,2</sup><br>
     <a href="https://lyx0501.github.io/">Yuxing Long</a><sup>1,2</sup>,
     <a href="https://simanxu.github.io/">Jiafeng Xu</a><sup>1</sup>,
     <a href="https://clorislili.github.io/clorisLi/">Xiaoqi Li</a><sup>1,2</sup>,
@@ -15,7 +15,7 @@
   <p><sup>1</sup> CFCS, School of Computer Science, Peking University &nbsp; <sup>2</sup> QYRO</p>
   <p>
     <img src="https://img.shields.io/badge/arXiv-Coming_Soon-b31b1b" alt="arXiv coming soon">
-    <a href="https://egomirror.github.io/"><img src="https://img.shields.io/badge/Project_Page-EgoMirror-284cbe" alt="EgoMirror project page"></a>
+    <a href="https://egomirror.github.io/"><img src="https://img.shields.io/badge/Project_Page-EgoMirror-green" alt="EgoMirror project page"></a>
   </p>
 </div>
 
