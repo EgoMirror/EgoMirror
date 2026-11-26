@@ -19,11 +19,11 @@
   </p>
 </div>
 
+EgoMirror converts egocentric human videos into synchronized head and wrist videos with robot actions for policy training. The official implementation is coming soon.
+
 <p align="center">
   <img src="assets/overview.webp" alt="EgoMirror overview showing binocular egocentric input, synthesized multi-view robot demonstrations, and real-world policy results">
 </p>
-
-EgoMirror converts egocentric human videos into synchronized head and wrist videos with robot actions for policy training. The official implementation is coming soon.
 
 ![EgoMirror framework for multi-view video generation and human-robot paired data construction](assets/framework.webp)
 
