@@ -12,7 +12,9 @@
     <a href="https://clorislili.github.io/clorisLi/">Xiaoqi Li</a><sup>1,2</sup>,
     <a href="https://zsdonghao.github.io/">Hao Dong</a><sup>1,2,&dagger;</sup>
   </p>
-  <p><sup>1</sup> CFCS, School of Computer Science, Peking University &nbsp; <sup>2</sup> QYRO &nbsp; <sup>&dagger;</sup> Corresponding Author</p>
+  <p><sup>1</sup> CFCS, School of Computer Science, Peking University &nbsp; <sup>2</sup> QYRO<br>
+    <sup>&dagger;</sup> Corresponding Author
+  </p>
   <p>
     <a href="https://arxiv.org/abs/2611.35934"><img src="https://img.shields.io/badge/arXiv-2611.35934-b31b1b" alt="arXiv:2611.35934"></a>
     <a href="https://egomirror.github.io/"><img src="https://img.shields.io/badge/Project_Page-EgoMirror-green" alt="EgoMirror project page"></a>
